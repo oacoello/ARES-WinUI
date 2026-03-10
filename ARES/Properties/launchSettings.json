@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ARES (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "ARES (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
